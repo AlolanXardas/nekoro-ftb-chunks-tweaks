@@ -1,0 +1,43 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+    modId = "nekoroftbchunkstweaks"
+    version = "1"
+    displayName = "Nekoro FTB Chunks Tweaks"
+    logoFile = "assets/nekoroftbchunkstweaks/icon.png"
+    logoBlur = false
+    authors = "Alolan Xardas"
+    description = "Better block colors on the FTB Chunks map and a settings screen that remembers where you were."
+
+[[dependencies.nekoroftbchunkstweaks]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.nekoroftbchunkstweaks]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.1,1.22)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.nekoroftbchunkstweaks]]
+    modId = "ftbchunks"
+    type = "required"
+    versionRange = "[2101.1.22,)"
+    ordering = "AFTER"
+    side = "CLIENT"
+
+[[dependencies.nekoroftbchunkstweaks]]
+    modId = "ftblibrary"
+    type = "required"
+    versionRange = "[2101.1.37,)"
+    ordering = "AFTER"
+    side = "CLIENT"
+
+[[mixins]]
+    config = "nekoroftbchunkstweaks.mixins.json"

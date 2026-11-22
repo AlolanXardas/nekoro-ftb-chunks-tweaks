@@ -1,0 +1,33 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.xardas.nekoroftbchunkstweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "AbstractThreePanelScreenAccessor",
+    "BaseScreenMixin",
+    "ColorMapLoaderMixin",
+    "ConfigEntryButtonAccessor",
+    "ConfigEntryButtonMixin",
+    "ConfigGroupButtonAccessor",
+    "ConfigGroupButtonMixin",
+    "ConfigManagerMixin",
+    "ConfigPanelMixin",
+    "CustomTopPanelMixin",
+    "EditConfigScreenAccessor",
+    "EditConfigScreenMixin",
+    "EntityIconLoaderMixin",
+    "FTBChunksClientMixin",
+    "GameRendererMixin",
+    "LargeMapScreenAccessor",
+    "LargeMapScreenMixin",
+    "MapManagerAccessor",
+    "RegionMapPanelAccessor",
+    "RenderMapImageTaskMixin",
+    "SNBTConfigMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

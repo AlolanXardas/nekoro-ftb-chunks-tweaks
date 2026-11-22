@@ -1,0 +1,30 @@
+{
+  "ftbchunks.config.client.nekoro_tweaks": "Nekoro Tweaks",
+  "ftbchunks.config.client.nekoro_tweaks.block_colors": "Block colors",
+  "ftbchunks.config.client.nekoro_tweaks.block_colors.tooltip": "FTB: as without this mod.\nFTB + Custom Colors: FTB with your custom block colors.\nNekoro: FTB's colors, texture colors for every other block.\nNekoro Saturated: Nekoro with stronger colors.\nNekoro Textures: texture colors for every block.",
+  "ftbchunks.config.client.nekoro_tweaks.custom_block_colors": "Custom block colors",
+  "ftbchunks.config.client.nekoro_tweaks.custom_block_colors.tooltip": "Block id and color, e.g. minecraft:stone #7F7F7F.\nRight-click a block on the large map to set its color there.\nNot used in FTB mode.",
+  "ftbchunks.config.client.nekoro_tweaks.auto_generated_icons": "Auto-generated icons",
+  "ftbchunks.config.client.nekoro_tweaks.preview_size": "Preview size",
+  "ftbchunks.config.client.nekoro_tweaks.preview_size.tooltip": "Size of the map preview next to these settings, in percent of the screen height.",
+  "ftbchunks.config.client.nekoro_tweaks.preview_zoom": "Preview zoom",
+  "ftbchunks.config.client.nekoro_tweaks.preview_zoom.tooltip": "1 shows 15 x 15 chunks around you, 4 about 4 x 4 chunks.",
+  "ftbchunks.config.client.nekoro_tweaks.auto_generated_icons.tooltip": "Mobs without an icon get one made from their model instead of a plain dot.\nIcons from FTB, its addons and resource packs are always used first.",
+
+  "nekoroftbchunkstweaks.block_colors.ftb": "FTB",
+  "nekoroftbchunkstweaks.block_colors.ftb_custom": "FTB + Custom Colors",
+  "nekoroftbchunkstweaks.block_colors.nekoro": "Nekoro",
+  "nekoroftbchunkstweaks.block_colors.nekoro_saturated": "Nekoro Saturated",
+  "nekoroftbchunkstweaks.block_colors.nekoro_textures": "Nekoro Textures",
+
+  "nekoroftbchunkstweaks.menu.block_color": "Block color: %s",
+  "nekoroftbchunkstweaks.menu.reset_block_color": "Reset block color",
+  "nekoroftbchunkstweaks.menu.all_block_colors": "Custom block colors...",
+  "nekoroftbchunkstweaks.search": "Search...",
+  "nekoroftbchunkstweaks.preview": "Preview",
+
+  "nekoroftbchunkstweaks.editor.title": "Custom block colors",
+  "nekoroftbchunkstweaks.editor.empty": "No custom colors yet. Right-click a block on the large map to add one.",
+  "nekoroftbchunkstweaks.editor.change": "Click to change the color",
+  "nekoroftbchunkstweaks.editor.remove": "Click to remove"
+}

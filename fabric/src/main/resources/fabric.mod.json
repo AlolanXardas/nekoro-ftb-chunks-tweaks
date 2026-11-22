@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nekoroftbchunkstweaks",
+  "version": "${version}",
+  "name": "Nekoro FTB Chunks Tweaks",
+  "description": "Better block colors on the FTB Chunks map and a settings screen that remembers where you were.",
+  "authors": ["Alolan Xardas"],
+  "license": "MIT",
+  "icon": "assets/nekoroftbchunkstweaks/icon.png",
+  "environment": "client",
+  "mixins": [
+    "nekoroftbchunkstweaks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "ftbchunks": ">=2101.1.22",
+    "ftblibrary": ">=2101.1.37"
+  }
+}
