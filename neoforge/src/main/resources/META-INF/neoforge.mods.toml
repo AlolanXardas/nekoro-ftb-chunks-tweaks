@@ -4,7 +4,7 @@ license = "MIT"
 
 [[mods]]
     modId = "nekoroftbchunkstweaks"
-    version = "1"
+    version = "${version}"
     displayName = "Nekoro FTB Chunks Tweaks"
     logoFile = "assets/nekoroftbchunkstweaks/icon.png"
     logoBlur = false

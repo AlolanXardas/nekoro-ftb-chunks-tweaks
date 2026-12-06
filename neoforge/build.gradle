@@ -35,3 +35,10 @@ jar {
         ])
     }
 }
+
+processResources {
+    inputs.property 'version', version
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand version: version
+    }
+}

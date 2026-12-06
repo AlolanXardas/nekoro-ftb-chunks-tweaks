@@ -51,7 +51,7 @@ public final class TweaksConfig {
         customBlockColorsValue.comment("Block id and color, e.g. \"minecraft:stone #7F7F7F\". Also set from the large map's right-click menu.");
         CUSTOM_BLOCK_COLORS.bind(customBlockColorsValue);
         MOB_ICONS.bind(root.addBoolean("auto_generated_icons", MOB_ICONS.fallback)
-                .comment("Mobs without an icon (FTB's plain dot) show a picture of their model"));
+                .comment("Mobs that FTB shows as a plain dot get a picture of their model"));
         PREVIEW_SIZE.bind(root.addInt("preview_size", PREVIEW_SIZE.fallback, 20, 60)
                 .comment("Size of the map preview next to these settings, in percent of the screen height"));
         PREVIEW_ZOOM.bind(root.addDouble("preview_zoom", PREVIEW_ZOOM.fallback, 1D, 8D)
